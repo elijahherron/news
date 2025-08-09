@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - Track Stories Over Time</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-gradient"></div>
+    
+    <header class="header">
+        <h1 class="logo">Timeline</h1>
+        <p class="tagline">Track stories as they evolve</p>
+    </header>
+
+    <main class="container">
+        <section class="top-stories">
+            <h2 class="section-title">Top Stories Today</h2>
+            <div class="stories-container">
+                <button class="scroll-arrow scroll-left" aria-label="Scroll left">&lt;</button>
+                <div class="stories-scroll" id="stories-scroll">
+                    <!-- Story cards will be dynamically populated -->
+                </div>
+                <button class="scroll-arrow scroll-right" aria-label="Scroll right">&gt;</button>
+            </div>
+        </section>
+
+        <section class="timeline-section" id="timeline" style="display: none;">
+            <div class="timeline-container">
+                <div class="timeline-connector"></div>
+                <div class="timeline-ruler">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-ticks" id="timeline-ticks">
+                        <!-- Timeline ticks will be dynamically populated -->
+                    </div>
+                </div>
+                <div class="timeline-items" id="timeline-items">
+                    <!-- Timeline items will be dynamically populated -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
